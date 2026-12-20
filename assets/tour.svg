@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" role="img">
+<title>A closed knight’s tour</title>
+<desc>One knight visits all 64 squares exactly once, then returns to a8 from b6.</desc>
+<style>
+text {fill:#ffeed2;font-family:Consolas,monospace;font-size:30px}
+.live {display:none}
+
+@media (prefers-reduced-motion:no-preference) {
+ .live {display:block}
+ .still {display:none}
+ .spark {animation:visit 48s linear infinite}
+ .trail {animation:draw 48s linear infinite}
+ .moves {animation:advance 48s steps(64,end) infinite}
+}
+@keyframes visit {
+0.0% { transform:translate(20px,20px) }
+1.5625% { transform:translate(100px,60px) }
+3.125% { transform:translate(180px,20px) }
+4.6875% { transform:translate(140px,100px) }
+6.25% { transform:translate(220px,140px) }
+7.8125% { transform:translate(300px,180px) }
+9.375% { transform:translate(260px,100px) }
+10.9375% { transform:translate(300px,20px) }
+12.5% { transform:translate(220px,60px) }
+14.0625% { transform:translate(300px,100px) }
+15.625% { transform:translate(260px,20px) }
+17.1875% { transform:translate(180px,60px) }
+18.75% { transform:translate(140px,140px) }
+20.3125% { transform:translate(60px,180px) }
+21.875% { transform:translate(20px,100px) }
+23.4375% { transform:translate(60px,20px) }
+25.0% { transform:translate(100px,100px) }
+26.5625% { transform:translate(140px,20px) }
+28.125% { transform:translate(60px,60px) }
+29.6875% { transform:translate(100px,140px) }
+31.25% { transform:translate(180px,100px) }
+32.8125% { transform:translate(260px,60px) }
+34.375% { transform:translate(300px,140px) }
+35.9375% { transform:translate(220px,100px) }
+37.5% { transform:translate(300px,60px) }
+39.0625% { transform:translate(220px,20px) }
+40.625% { transform:translate(140px,60px) }
+42.1875% { transform:translate(180px,140px) }
+43.75% { transform:translate(260px,180px) }
+45.3125% { transform:translate(300px,260px) }
+46.875% { transform:translate(220px,300px) }
+48.4375% { transform:translate(260px,220px) }
+50.0% { transform:translate(300px,300px) }
+51.5625% { transform:translate(220px,260px) }
+53.125% { transform:translate(140px,300px) }
+54.6875% { transform:translate(180px,220px) }
+56.25% { transform:translate(100px,180px) }
+57.8125% { transform:translate(20px,140px) }
+59.375% { transform:translate(60px,220px) }
+60.9375% { transform:translate(20px,300px) }
+62.5% { transform:translate(100px,260px) }
+64.0625% { transform:translate(20px,220px) }
+65.625% { transform:translate(60px,300px) }
+67.1875% { transform:translate(140px,260px) }
+68.75% { transform:translate(180px,180px) }
+70.3125% { transform:translate(260px,140px) }
+71.875% { transform:translate(300px,220px) }
+73.4375% { transform:translate(260px,300px) }
+75.0% { transform:translate(220px,220px) }
+76.5625% { transform:translate(180px,300px) }
+78.125% { transform:translate(260px,260px) }
+79.6875% { transform:translate(220px,180px) }
+81.25% { transform:translate(140px,220px) }
+82.8125% { transform:translate(60px,260px) }
+84.375% { transform:translate(20px,180px) }
+85.9375% { transform:translate(100px,220px) }
+87.5% { transform:translate(20px,260px) }
+89.0625% { transform:translate(100px,300px) }
+90.625% { transform:translate(180px,260px) }
+92.1875% { transform:translate(140px,180px) }
+93.75% { transform:translate(60px,140px) }
+95.3125% { transform:translate(20px,60px) }
+96.875% { transform:translate(100px,20px) }
+98.4375% { transform:translate(60px,100px) }
+100.0% { transform:translate(20px,20px) }
+}
+@keyframes draw {from {stroke-dashoffset:64} to {stroke-dashoffset:0}}
+@keyframes advance {to {transform:translateY(-3840px)}}
+
+</style>
+<defs>
+ <pattern id="board" patternUnits="userSpaceOnUse" width="80" height="80">
+  <rect width="80" height="80" fill="#0c1120"/>
+  <path d="M0 0h40v40H0zM40 40h40v40H40z" fill="#222938"/>
+ </pattern>
+ <clipPath id="window"><rect width="470" height="60"/></clipPath>
+ <radialGradient id="halo">
+  <stop stop-color="#ff9336"/><stop offset="1" stop-color="#ff7230" stop-opacity="0"/>
+ </radialGradient>
+</defs>
+<rect width="1000" height="400" fill="#070b16"/>
+<path stroke="#ffeed2" stroke-width="1.6" stroke-linecap="round" opacity=".62" d="M487 63h.1M645 313h.1M413 274h.1M942 351h.1M17 104h.1M275 360h.1M934 323h.1M822 391h.1M206 357h.1M839 398h.1M668 75h.1M81 213h.1M450 101h.1M738 12h.1M85 206h.1M695 2h.1M949 32h.1M178 53h.1M600 23h.1M972 301h.1M270 112h.1M552 100h.1M90 15h.1M788 234h.1M406 109h.1M302 380h.1M140 281h.1M437 183h.1M521 157h.1M765 186h.1M704 249h.1M531 91h.1M51 0h.1M236 238h.1M164 109h.1M224 28h.1M656 143h.1M222 344h.1M251 15h.1M739 155h.1M895 57h.1M908 80h.1M305 114h.1M657 291h.1M692 121h.1M931 335h.1M248 76h.1M631 132h.1M434 227h.1M307 362h.1M381 87h.1M280 79h.1M846 91h.1M305 22h.1M130 27h.1M113 61h.1M941 261h.1M57 86h.1M902 170h.1M984 287h.1M256 216h.1M994 242h.1M45 344h.1M504 162h.1M707 263h.1M723 19h.1M54 382h.1M704 274h.1M320 344h.1M881 72h.1M842 388h.1M746 390h.1M111 256h.1M336 157h.1M638 258h.1M131 200h.1M833 198h.1M382 69h.1M333 213h.1M8 347h.1M9 158h.1M675 325h.1M628 393h.1M175 195h.1M190 392h.1M541 354h.1M235 243h.1M285 288h.1M458 42h.1M324 152h.1M261 12h.1M435 185h.1M764 332h.1M107 385h.1M126 240h.1M659 184h.1M758 249h.1M98 23h.1M544 339h.1M524 46h.1M22 371h.1M919 309h.1M764 256h.1M612 63h.1M417 193h.1M117 196h.1M165 268h.1M754 78h.1M853 150h.1M358 288h.1M124 106h.1M674 0h.1M342 115h.1M152 197h.1M87 105h.1M543 215h.1M143 3h.1M290 159h.1M423 387h.1M139 241h.1M26 160h.1M525 141h.1M434 381h.1M626 390h.1M467 169h.1M141 104h.1M550 106h.1M345 132h.1M926 285h.1M176 248h.1M34 95h.1M835 4h.1M343 302h.1M698 169h.1M966 326h.1M668 84h.1M208 335h.1M915 385h.1M722 148h.1M559 203h.1M286 158h.1M15 320h.1M431 142h.1M829 224h.1M952 264h.1M365 14h.1M784 31h.1M359 220h.1M256 195h.1M912 11h.1M731 86h.1M772 245h.1M74 234h.1M426 19h.1M567 261h.1M531 284h.1M151 199h.1M450 237h.1M781 228h.1M471 12h.1M379 199h.1M936 377h.1M281 266h.1M536 4h.1M135 105h.1M688 106h.1M440 12h.1M734 197h.1M607 121h.1M955 225h.1M65 379h.1M28 166h.1M563 74h.1M923 283h.1M946 335h.1M796 385h.1M238 196h.1M537 146h.1M251 341h.1M672 138h.1M928 256h.1M718 263h.1M852 359h.1M519 85h.1M952 222h.1M955 29h.1M313 32h.1M583 31h.1M387 222h.1M484 142h.1M981 93h.1M493 253h.1M440 270h.1M751 165h.1M435 160h.1M96 184h.1M778 319h.1M564 294h.1M464 289h.1M446 66h.1M373 379h.1M622 308h.1M549 370h.1M278 39h.1M836 55h.1M669 1h.1M91 91h.1M52 295h.1M493 265h.1M502 361h.1M787 357h.1M16 358h.1M27 63h.1M380 394h.1M756 232h.1M130 348h.1M8 82h.1M662 48h.1M827 122h.1M476 328h.1M958 116h.1M907 22h.1M911 68h.1M462 318h.1M91 193h.1M523 111h.1M697 217h.1M621 88h.1M162 37h.1M836 195h.1M451 15h.1M25 271h.1M925 205h.1M39 246h.1M206 167h.1M213 242h.1M635 255h.1M421 204h.1M238 89h.1M934 22h.1M769 278h.1M225 236h.1M872 31h.1M678 13h.1M847 166h.1M267 66h.1M138 111h.1M720 243h.1M158 332h.1M213 28h.1M972 330h.1M360 328h.1M243 133h.1M567 249h.1M680 63h.1M998 155h.1M706 221h.1M818 212h.1M252 346h.1M476 87h.1M477 334h.1M620 147h.1M120 59h.1M601 72h.1M386 121h.1M572 383h.1M264 109h.1M717 75h.1M402 176h.1M549 397h.1M430 189h.1M534 310h.1M992 85h.1M282 379h.1M358 41h.1M869 185h.1M48 4h.1M449 318h.1M53 380h.1M783 269h.1M826 127h.1M114 293h.1M554 385h.1M153 393h.1M540 244h.1M487 9h.1M352 273h.1M633 148h.1M150 182h.1M609 196h.1M462 225h.1M780 46h.1M499 298h.1M122 82h.1M752 232h.1M564 112h.1M452 9h.1M944 226h.1M838 164h.1M63 25h.1M829 370h.1M17 338h.1M109 394h.1M786 223h.1M182 284h.1M56 83h.1M445 27h.1M282 121h.1M125 346h.1M496 69h.1M897 376h.1M791 325h.1M899 272h.1M860 376h.1M930 350h.1M449 280h.1M947 208h.1M575 172h.1M867 168h.1M342 353h.1M815 86h.1M736 7h.1M442 257h.1M269 333h.1M330 94h.1M849 195h.1M130 324h.1M445 380h.1M663 230h.1M262 287h.1M47 262h.1M618 208h.1M895 312h.1M798 74h.1M653 100h.1M69 174h.1M706 231h.1M474 151h.1M971 72h.1M614 187h.1"/>
+<g transform="translate(745 200)" stroke="#ffcb99" stroke-width=".85" fill="none" opacity=".68">
+ <circle r="243"/><circle r="236" stroke-dasharray="3 8"/>
+ <ellipse rx="362" ry="105" transform="rotate(-26)"/>
+ <ellipse rx="368" ry="112" transform="rotate(-26)" stroke-dasharray="6 7"/>
+</g>
+<path fill="#ffeed2" d="M460 40q1 19 17 20q-16 1-17 20q-1-19-17-20q16-1 17-20Z"/>
+<text x="48" y="113" style="font-size:24px;letter-spacing:4px;fill:#ff9a55">CHESS / PYTHON</text>
+<text x="44" y="196" style="font:66px Georgia,serif;letter-spacing:-2px">A knight’s tour<tspan fill="#ff8739">.</tspan></text>
+<path d="M48 231H451" stroke="#a87956" stroke-width="1.4"/>
+<g transform="translate(48 253)" clip-path="url(#window)">
+ <text class="still" y="40">64 squares · 1 orbit</text>
+ <g class="live moves"><text x="0" y="40">01 / 64 &#160; a8 → c7</text>
+<text x="0" y="100">02 / 64 &#160; c7 → e8</text>
+<text x="0" y="160">03 / 64 &#160; e8 → d6</text>
+<text x="0" y="220">04 / 64 &#160; d6 → f5</text>
+<text x="0" y="280">05 / 64 &#160; f5 → h4</text>
+<text x="0" y="340">06 / 64 &#160; h4 → g6</text>
+<text x="0" y="400">07 / 64 &#160; g6 → h8</text>
+<text x="0" y="460">08 / 64 &#160; h8 → f7</text>
+<text x="0" y="520">09 / 64 &#160; f7 → h6</text>
+<text x="0" y="580">10 / 64 &#160; h6 → g8</text>
+<text x="0" y="640">11 / 64 &#160; g8 → e7</text>
+<text x="0" y="700">12 / 64 &#160; e7 → d5</text>
+<text x="0" y="760">13 / 64 &#160; d5 → b4</text>
+<text x="0" y="820">14 / 64 &#160; b4 → a6</text>
+<text x="0" y="880">15 / 64 &#160; a6 → b8</text>
+<text x="0" y="940">16 / 64 &#160; b8 → c6</text>
+<text x="0" y="1000">17 / 64 &#160; c6 → d8</text>
+<text x="0" y="1060">18 / 64 &#160; d8 → b7</text>
+<text x="0" y="1120">19 / 64 &#160; b7 → c5</text>
+<text x="0" y="1180">20 / 64 &#160; c5 → e6</text>
+<text x="0" y="1240">21 / 64 &#160; e6 → g7</text>
+<text x="0" y="1300">22 / 64 &#160; g7 → h5</text>
+<text x="0" y="1360">23 / 64 &#160; h5 → f6</text>
+<text x="0" y="1420">24 / 64 &#160; f6 → h7</text>
+<text x="0" y="1480">25 / 64 &#160; h7 → f8</text>
+<text x="0" y="1540">26 / 64 &#160; f8 → d7</text>
+<text x="0" y="1600">27 / 64 &#160; d7 → e5</text>
+<text x="0" y="1660">28 / 64 &#160; e5 → g4</text>
+<text x="0" y="1720">29 / 64 &#160; g4 → h2</text>
+<text x="0" y="1780">30 / 64 &#160; h2 → f1</text>
+<text x="0" y="1840">31 / 64 &#160; f1 → g3</text>
+<text x="0" y="1900">32 / 64 &#160; g3 → h1</text>
+<text x="0" y="1960">33 / 64 &#160; h1 → f2</text>
+<text x="0" y="2020">34 / 64 &#160; f2 → d1</text>
+<text x="0" y="2080">35 / 64 &#160; d1 → e3</text>
+<text x="0" y="2140">36 / 64 &#160; e3 → c4</text>
+<text x="0" y="2200">37 / 64 &#160; c4 → a5</text>
+<text x="0" y="2260">38 / 64 &#160; a5 → b3</text>
+<text x="0" y="2320">39 / 64 &#160; b3 → a1</text>
+<text x="0" y="2380">40 / 64 &#160; a1 → c2</text>
+<text x="0" y="2440">41 / 64 &#160; c2 → a3</text>
+<text x="0" y="2500">42 / 64 &#160; a3 → b1</text>
+<text x="0" y="2560">43 / 64 &#160; b1 → d2</text>
+<text x="0" y="2620">44 / 64 &#160; d2 → e4</text>
+<text x="0" y="2680">45 / 64 &#160; e4 → g5</text>
+<text x="0" y="2740">46 / 64 &#160; g5 → h3</text>
+<text x="0" y="2800">47 / 64 &#160; h3 → g1</text>
+<text x="0" y="2860">48 / 64 &#160; g1 → f3</text>
+<text x="0" y="2920">49 / 64 &#160; f3 → e1</text>
+<text x="0" y="2980">50 / 64 &#160; e1 → g2</text>
+<text x="0" y="3040">51 / 64 &#160; g2 → f4</text>
+<text x="0" y="3100">52 / 64 &#160; f4 → d3</text>
+<text x="0" y="3160">53 / 64 &#160; d3 → b2</text>
+<text x="0" y="3220">54 / 64 &#160; b2 → a4</text>
+<text x="0" y="3280">55 / 64 &#160; a4 → c3</text>
+<text x="0" y="3340">56 / 64 &#160; c3 → a2</text>
+<text x="0" y="3400">57 / 64 &#160; a2 → c1</text>
+<text x="0" y="3460">58 / 64 &#160; c1 → e2</text>
+<text x="0" y="3520">59 / 64 &#160; e2 → d4</text>
+<text x="0" y="3580">60 / 64 &#160; d4 → b5</text>
+<text x="0" y="3640">61 / 64 &#160; b5 → a7</text>
+<text x="0" y="3700">62 / 64 &#160; a7 → c8</text>
+<text x="0" y="3760">63 / 64 &#160; c8 → b6</text>
+<text x="0" y="3820">64 / 64 &#160; b6 → a8</text></g>
+</g>
+<g transform="translate(585 40)">
+ <rect x="-8" y="-8" width="336" height="336" fill="#070b16" stroke="#bb976e"/>
+ <rect width="320" height="320" fill="url(#board)"/>
+ <polyline points="20,20 100,60 180,20 140,100 220,140 300,180 260,100 300,20 220,60 300,100 260,20 180,60 140,140 60,180 20,100 60,20 100,100 140,20 60,60 100,140 180,100 260,60 300,140 220,100 300,60 220,20 140,60 180,140 260,180 300,260 220,300 260,220 300,300 220,260 140,300 180,220 100,180 20,140 60,220 20,300 100,260 20,220 60,300 140,260 180,180 260,140 300,220 260,300 220,220 180,300 260,260 220,180 140,220 60,260 20,180 100,220 20,260 100,300 180,260 140,180 60,140 20,60 100,20 60,100 20,20" fill="none" stroke="#b6a58f" stroke-width="1.7"/>
+ <polyline class="live trail" points="20,20 100,60 180,20 140,100 220,140 300,180 260,100 300,20 220,60 300,100 260,20 180,60 140,140 60,180 20,100 60,20 100,100 140,20 60,60 100,140 180,100 260,60 300,140 220,100 300,60 220,20 140,60 180,140 260,180 300,260 220,300 260,220 300,300 220,260 140,300 180,220 100,180 20,140 60,220 20,300 100,260 20,220 60,300 140,260 180,180 260,140 300,220 260,300 220,220 180,300 260,260 220,180 140,220 60,260 20,180 100,220 20,260 100,300 180,260 140,180 60,140 20,60 100,20 60,100 20,20" fill="none" pathLength="64"
+  stroke-dasharray="64 64" stroke="#ff8739" stroke-width="2.8"/>
+ <path d="M20 20h.01M100 60h.01M180 20h.01M140 100h.01M220 140h.01M300 180h.01M260 100h.01M300 20h.01M220 60h.01M300 100h.01M260 20h.01M180 60h.01M140 140h.01M60 180h.01M20 100h.01M60 20h.01M100 100h.01M140 20h.01M60 60h.01M100 140h.01M180 100h.01M260 60h.01M300 140h.01M220 100h.01M300 60h.01M220 20h.01M140 60h.01M180 140h.01M260 180h.01M300 260h.01M220 300h.01M260 220h.01M300 300h.01M220 260h.01M140 300h.01M180 220h.01M100 180h.01M20 140h.01M60 220h.01M20 300h.01M100 260h.01M20 220h.01M60 300h.01M140 260h.01M180 180h.01M260 140h.01M300 220h.01M260 300h.01M220 220h.01M180 300h.01M260 260h.01M220 180h.01M140 220h.01M60 260h.01M20 180h.01M100 220h.01M20 260h.01M100 300h.01M180 260h.01M140 180h.01M60 140h.01M20 60h.01M100 20h.01M60 100h.01" stroke="#ffeed2" stroke-width="7.5" stroke-linecap="round"/>
+ <g class="live spark">
+  <circle r="29" fill="url(#halo)"/>
+  <circle r="10" fill="#ff8739" stroke="#fff6dc" stroke-width="2"/>
+  <path d="M0-17Q1-1 17 0Q1 1 0 17Q-1 1-17 0Q-1-1 0-17Z" fill="#fff6dc"/>
+ </g>
+</g>
+</svg>
