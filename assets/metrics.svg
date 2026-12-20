@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="162"
+ viewBox="0 0 1000 162" role="img" aria-labelledby="title">
+<title id="title">CampusQueue, 3 confirmed and 17 waiting. Customer Churn, 0.8486 test ROC-AUC and a 23.55 percentage point recall gain. Sales Warehouse, no duplicate keys. Placement Tracker, 22 automated tests.</title>
+<style>
+text{font-family:Consolas,SFMono-Regular,monospace;fill:#ffeed2}
+.display{font-family:Georgia,"Times New Roman",serif}
+.label{fill:#ff9a55;letter-spacing:.9px}
+.moving{display:none}
+.wire{stroke:#bb976e;fill:none;stroke-width:1}
+.draft{stroke:#ffeed2;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes glow{0%,100%{opacity:.56}55%{opacity:1}}
+@media(prefers-reduced-motion:no-preference){
+ .still{display:none}.moving{display:inline}
+ .sketch{stroke-dasharray:1;animation:draw 1.3s ease-in-out both}
+ .twinkle{animation:glow 4s ease-in-out infinite}
+}
+@media(prefers-reduced-motion:reduce){
+ .moving{display:none}.still{display:inline}*{animation:none;filter:none}
+}
+</style>
+<defs></defs>
+<rect class="paper" width="1000" height="162" fill="#070b16"/>
+
+<g transform="translate(100 0)" text-anchor="middle">
+ <rect x="-96" y="5" width="192" height="152" fill="#0c1120" stroke="#a87956" stroke-opacity=".7"/>
+ <path d="M-96 20V5h15M81 157h15v-15" stroke="#bb976e" fill="none"/>
+ <path d="M-68 24H-13M13 24H68" class="wire" opacity=".7"/>
+ <g class="twinkle" style="animation-delay:-0.0s"><path transform="translate(0 24) scale(10)" fill="#ff8739" d="M0-1Q.06-.09 .85 0Q.06 .09 0 1Q-.06 .09-.85 0Q-.06-.09 0-1Z"/></g>
+ <text y="54" class="label" font-size="18">CAMPUSQUEUE</text>
+ <text y="101" class="display" font-size="46">3 / 17</text>
+ <text y="135" class="display" font-size="22">Booked / waiting</text>
+</g>
+<g transform="translate(300 0)" text-anchor="middle">
+ <rect x="-96" y="5" width="192" height="152" fill="#0c1120" stroke="#a87956" stroke-opacity=".7"/>
+ <path d="M-96 20V5h15M81 157h15v-15" stroke="#bb976e" fill="none"/>
+ <path d="M-68 24H-13M13 24H68" class="wire" opacity=".7"/>
+ <g class="twinkle" style="animation-delay:-0.7s"><path transform="translate(0 24) scale(10)" fill="#ff8739" d="M0-1Q.06-.09 .85 0Q.06 .09 0 1Q-.06 .09-.85 0Q-.06-.09 0-1Z"/></g>
+ <text y="54" class="label" font-size="18">CHURN</text>
+ <text y="101" class="display" font-size="46">0.8486</text>
+ <text y="135" class="display" font-size="22">Test ROC-AUC</text>
+</g>
+<g transform="translate(500 0)" text-anchor="middle">
+ <rect x="-96" y="5" width="192" height="152" fill="#0c1120" stroke="#a87956" stroke-opacity=".7"/>
+ <path d="M-96 20V5h15M81 157h15v-15" stroke="#bb976e" fill="none"/>
+ <path d="M-68 24H-13M13 24H68" class="wire" opacity=".7"/>
+ <g class="twinkle" style="animation-delay:-1.4s"><path transform="translate(0 24) scale(10)" fill="#ff8739" d="M0-1Q.06-.09 .85 0Q.06 .09 0 1Q-.06 .09-.85 0Q-.06-.09 0-1Z"/></g>
+ <text y="54" class="label" font-size="18">CHURN</text>
+ <text y="101" class="display" font-size="37">+23.55 pp</text>
+ <text y="135" class="display" font-size="22">Recall gain</text>
+</g>
+<g transform="translate(700 0)" text-anchor="middle">
+ <rect x="-96" y="5" width="192" height="152" fill="#0c1120" stroke="#a87956" stroke-opacity=".7"/>
+ <path d="M-96 20V5h15M81 157h15v-15" stroke="#bb976e" fill="none"/>
+ <path d="M-68 24H-13M13 24H68" class="wire" opacity=".7"/>
+ <g class="twinkle" style="animation-delay:-2.1s"><path transform="translate(0 24) scale(10)" fill="#ff8739" d="M0-1Q.06-.09 .85 0Q.06 .09 0 1Q-.06 .09-.85 0Q-.06-.09 0-1Z"/></g>
+ <text y="54" class="label" font-size="18">WAREHOUSE</text>
+ <text y="101" class="display" font-size="46">0</text>
+ <text y="135" class="display" font-size="22">Duplicate keys</text>
+</g>
+<g transform="translate(900 0)" text-anchor="middle">
+ <rect x="-96" y="5" width="192" height="152" fill="#0c1120" stroke="#a87956" stroke-opacity=".7"/>
+ <path d="M-96 20V5h15M81 157h15v-15" stroke="#bb976e" fill="none"/>
+ <path d="M-68 24H-13M13 24H68" class="wire" opacity=".7"/>
+ <g class="twinkle" style="animation-delay:-2.8s"><path transform="translate(0 24) scale(10)" fill="#ff8739" d="M0-1Q.06-.09 .85 0Q.06 .09 0 1Q-.06 .09-.85 0Q-.06-.09 0-1Z"/></g>
+ <text y="54" class="label" font-size="18">TRACKER</text>
+ <text y="101" class="display" font-size="46">22</text>
+ <text y="135" class="display" font-size="22">Automated tests</text>
+</g>
+</svg>

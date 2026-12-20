@@ -1,5 +1,6 @@
 """Trace a closed knight's tour with 60 of 64 edges in quarter-turn symmetry."""
 
+from datetime import date, datetime, timezone
 from pathlib import Path
 from random import Random
 
@@ -19,26 +20,37 @@ def orbit(square):
     return frozenset((square, a, b, rotate(b)))
 
 
-def quarter(square, used=frozenset()):
+def quarter(square, used=frozenset(), moves=MOVES):
     """Find a path from f5 to c5 using one square from each rotational orbit."""
     if square == (2, 3):
         return (square,) if len(used) == 60 else None
     used = used | orbit(square)
     x, y = square
-    for dx, dy in MOVES:
+    for dx, dy in moves:
         a, b = x + dx, y + dy
         if 0 <= a < 8 and 0 <= b < 8 and (a, b) not in used:
-            tail = quarter((a, b), used)
+            tail = quarter((a, b), used, moves)
             if tail:
                 return (square,) + tail
     return None
 
 
-def closed_tour():
+def daily_moves(today: date):
+    """Rotate through the six viable first jumps, then shuffle the other moves."""
+    # From f5, d6 and e3 are already reserved by the first rotational orbit.
+    starts = [move for move in MOVES if (5 + move[0], 3 + move[1]) not in orbit((5, 3))]
+    first = starts[today.toordinal() % len(starts)]
+    remaining = [move for move in MOVES if move != first]
+    Random(today.toordinal()).shuffle(remaining)
+    return (first, *remaining)
+
+
+def closed_tour(today: date | None = None):
     """Return 64 distinct (column, row) pairs starting at a8, with a8 at (0, 0)."""
     # Sixteen moves preserve square color, but a quarter-turn changes it.
     # Reverse alternate arms to connect their ends with four central jumps.
-    arm = quarter((5, 3))
+    moves = daily_moves(today) if today else MOVES
+    arm = quarter((5, 3), moves=moves)
     if not arm:
         raise ValueError("No quarter path found")
     half = arm + tuple(rotate(p) for p in reversed(arm))
@@ -82,8 +94,9 @@ def render(path, *, still=False):
  .still {{display:none}}
  .spark {{animation:visit 48s linear infinite}}
  .trail {{animation:draw 48s linear infinite}}
- .moves {{animation:advance 48s steps(64,end) infinite}}
+ .moves {{animation:advance 48s steps(64, end) infinite}}
 }}
+@media (prefers-reduced-motion:reduce) {{.live {{display:none}} .still {{display:block}}}}
 @keyframes visit {{
 {frames}
 }}
@@ -94,9 +107,9 @@ def render(path, *, still=False):
         labels = ""
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" role="img">
 <title>A closed knight’s tour</title>
-<desc>One knight visits all 64 squares exactly once, then returns to a8 from b6.</desc>
+<desc>One knight visits all 64 squares exactly once, then returns to a8 from {notation(path[-1])}.</desc>
 <style>
-text {{fill:#ffeed2;font-family:Consolas,monospace;font-size:30px}}
+text {{fill:#ffeed2;font-family:Consolas,SFMono-Regular,monospace;font-size:30px}}
 .live {{display:none}}
 {animation}
 </style>
@@ -107,12 +120,12 @@ text {{fill:#ffeed2;font-family:Consolas,monospace;font-size:30px}}
  </pattern>
  <clipPath id="window"><rect width="470" height="60"/></clipPath>
  <radialGradient id="halo">
-  <stop stop-color="#ff9336"/><stop offset="1" stop-color="#ff7230" stop-opacity="0"/>
+  <stop stop-color="#ff9a55"/><stop offset="1" stop-color="#ff8739" stop-opacity="0"/>
  </radialGradient>
 </defs>
 <rect width="1000" height="400" fill="#070b16"/>
 <path stroke="#ffeed2" stroke-width="1.6" stroke-linecap="round" opacity=".62" d="{stars}"/>
-<g transform="translate(745 200)" stroke="#ffcb99" stroke-width=".85" fill="none" opacity=".68">
+<g transform="translate(745 200)" stroke="#bb976e" stroke-width=".85" fill="none" opacity=".68">
  <circle r="243"/><circle r="236" stroke-dasharray="3 8"/>
  <ellipse rx="362" ry="105" transform="rotate(-26)"/>
  <ellipse rx="368" ry="112" transform="rotate(-26)" stroke-dasharray="6 7"/>
@@ -128,22 +141,28 @@ text {{fill:#ffeed2;font-family:Consolas,monospace;font-size:30px}}
 <g transform="translate(585 40)">
  <rect x="-8" y="-8" width="336" height="336" fill="#070b16" stroke="#bb976e"/>
  <rect width="320" height="320" fill="url(#board)"/>
- <polyline points="{line}" fill="none" stroke="#b6a58f" stroke-width="1.7"/>
+ <polyline points="{line}" fill="none" stroke="#bb976e" stroke-width="1.7"/>
  <polyline class="live trail" points="{line}" fill="none" pathLength="64"
   stroke-dasharray="64 64" stroke="#ff8739" stroke-width="2.8"/>
  <path d="{nodes}" stroke="#ffeed2" stroke-width="7.5" stroke-linecap="round"/>
  <g class="live spark">
   <circle r="29" fill="url(#halo)"/>
-  <circle r="10" fill="#ff8739" stroke="#fff6dc" stroke-width="2"/>
-  <path d="M0-17Q1-1 17 0Q1 1 0 17Q-1 1-17 0Q-1-1 0-17Z" fill="#fff6dc"/>
+  <circle r="10" fill="#ff8739" stroke="#ffeed2" stroke-width="2"/>
+  <path d="M0-17Q1-1 17 0Q1 1 0 17Q-1 1-17 0Q-1-1 0-17Z" fill="#ffeed2"/>
  </g>
 </g>
 </svg>
 """
 
 
+def render_pair(today: date) -> tuple[str, str]:
+    """Both renderings use the same verified route for a given UTC day."""
+    path = closed_tour(today)
+    return render(path), render(path, still=True)
+
+
 if __name__ == "__main__":
     output = Path(__file__).resolve().parents[1] / "assets"
-    tour = closed_tour()
-    for name, still in [("tour.svg", False), ("tour-still.svg", True)]:
-        (output / name).write_text(render(tour, still=still), encoding="utf-8", newline="\n")
+    pair = render_pair(datetime.now(timezone.utc).date())
+    for name, svg in zip(("tour.svg", "tour-still.svg"), pair):
+        (output / name).write_text(svg, encoding="utf-8", newline="\n")

@@ -1,8 +1,10 @@
-[← Achintya Narula](https://github.com/Achintya-Narula) &nbsp; · &nbsp; [Next project →](./sales-warehouse.md)
+[← CampusQueue](./campus-queue.md) &nbsp; · &nbsp; [Profile](../README.md) &nbsp; · &nbsp; [Sales Warehouse →](./sales-warehouse.md)
 
 ![Customer Churn · Machine learning](../assets/churn.svg)
 
 # When should a model flag a customer?
+
+[Public project summary](https://achintya-portfolio-roan.vercel.app/#projects) &nbsp; · &nbsp; [Source code (private)](https://github.com/Achintya-Narula/customer-churn-ml) requires repository access.
 
 I wanted to see how well a model could rank telecom customers by their likelihood of leaving. The harder question came after training. How many false alarms would I accept to catch more customers at risk?
 
@@ -26,9 +28,11 @@ I used out-of-fold predictions from the training data to choose a second cutoff 
 
 | Cutoff | Precision | Recall |
 | ---: | ---: | ---: |
-| 0.50 | 66.5% | 50.1% |
-| 0.34 | 55.8% | 73.7% |
+| 0.50 | 66.48% | 50.11% |
+| 0.34 | 55.84% | 73.66% |
 
-At the lower cutoff, the model caught about **74 of every 100** customers who left, up from 50. It also flagged more people who stayed. I'd want to know the cost of an outreach call, the value of retaining a customer and how well the probabilities are calibrated before choosing a cutoff for real use.
+At the lower cutoff, the model caught about **74 of every 100** customers who left, up from 50. Recall rose by **23.6 percentage points**. Precision fell by 10.6 percentage points, so a larger share of calls would go to people who stayed.
 
-[Back to my profile](https://github.com/Achintya-Narula) &nbsp; · &nbsp; [Sales Warehouse →](./sales-warehouse.md)
+I'd want to know the cost of an outreach call, the value of retaining a customer and how well the probabilities are calibrated before choosing a cutoff for real use.
+
+[Back to my profile](../README.md) &nbsp; · &nbsp; [Sales Warehouse →](./sales-warehouse.md)

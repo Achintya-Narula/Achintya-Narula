@@ -1,8 +1,10 @@
-[← Achintya Narula](https://github.com/Achintya-Narula) &nbsp; · &nbsp; [Next project →](./customer-churn.md)
+[← Achintya Narula](../README.md) &nbsp; · &nbsp; [Customer Churn →](./customer-churn.md)
 
 ![CampusQueue · Backend](../assets/campus.svg)
 
 # Who gets the last seat?
+
+[Public project summary](https://achintya-portfolio-roan.vercel.app/#projects) &nbsp; · &nbsp; [Source code (private)](https://github.com/Achintya-Narula/campus-queue) requires repository access.
 
 Imagine two students trying to register for a workshop. Two of the three seats are full. If both requests count the confirmed students before either writes a registration, **both can see the same empty seat**.
 
@@ -25,8 +27,8 @@ Cancellations use the same lock. If a confirmed student cancels, the first perso
 
 ## How I checked it
 
-I ran the registration test against PostgreSQL in a Testcontainers environment. **20 students** competed for **3 seats** across **8 threads**. Each of five runs ended with **3 confirmed registrations and 17 waitlist entries**.
+I ran **28 integration tests** against PostgreSQL using Testcontainers. In the registration test, **20 students** competed for **3 seats** across **8 threads**. Each of five runs ended with **3 confirmed registrations and 17 waitlist entries**.
 
 This tests the seat limit under contention. To measure how long students would actually wait, I'd also track response times and lock waits as the number of simultaneous requests grows.
 
-[Back to my profile](https://github.com/Achintya-Narula) &nbsp; · &nbsp; [Customer Churn →](./customer-churn.md)
+[Back to my profile](../README.md) &nbsp; · &nbsp; [Customer Churn →](./customer-churn.md)

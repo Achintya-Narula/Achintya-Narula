@@ -1,8 +1,10 @@
-[← Achintya Narula](https://github.com/Achintya-Narula) &nbsp; · &nbsp; [Sketchbook →](https://github.com/Achintya-Narula/Achintya-Narula/tree/main/sketchbook)
+[← Customer Churn](./customer-churn.md) &nbsp; · &nbsp; [Profile](../README.md) &nbsp; · &nbsp; [Lab notes →](./lab.md)
 
 ![Sales Warehouse · Data engineering](../assets/warehouse.svg)
 
 # What happens if a batch runs twice?
+
+[Public project summary](https://achintya-portfolio-roan.vercel.app/#projects) &nbsp; · &nbsp; [Source code (private)](https://github.com/Achintya-Narula/sales-data-warehouse) requires repository access.
 
 A load finishes, but the job runner never gets the confirmation. Should it be safe to try again? I built a small warehouse in SQL Server to test that question with data I could regenerate.
 
@@ -24,4 +26,4 @@ I used a fixed seed in Python to generate **500 customers, 60 products and 5,000
 
 I check these results in a SQL Server container, including the final row counts and duplicates. The design assumes one writer at a time. It also overwrites customer attributes, so answering a historical question like “Where did this customer live on the day of the sale?” would require keeping earlier versions.
 
-[Back to my profile](https://github.com/Achintya-Narula) &nbsp; · &nbsp; [A knight’s tour →](https://github.com/Achintya-Narula/Achintya-Narula/tree/main/sketchbook)
+[Back to my profile](../README.md) &nbsp; · &nbsp; [Lab notes →](./lab.md) &nbsp; · &nbsp; [A knight’s tour →](../sketchbook/README.md)

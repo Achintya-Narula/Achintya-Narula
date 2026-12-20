@@ -1,0 +1,43 @@
+name: Update observatory
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - 'scripts/**'
+      - 'sketchbook/**'
+      - '.github/workflows/update.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: observatory-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  draw:
+    if: github.repository == 'Achintya-Narula/Achintya-Narula' && github.ref_type == 'branch'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - name: Test the collector and drawings
+        run: python -m unittest discover -s scripts
+      - name: Redraw with public data
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python scripts/generate.py --require-live
+      - name: Publish changes on the default branch
+        if: github.ref_name == github.event.repository.default_branch
+        run: |
+          git add -- assets/header.svg assets/live.svg assets/tour.svg assets/tour-still.svg assets/orbit.svg assets/process.svg assets/metrics.svg assets/stack.svg assets/h-*.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Refresh public activity and daily chess drawing"
+          git push origin "HEAD:$GITHUB_REF"
