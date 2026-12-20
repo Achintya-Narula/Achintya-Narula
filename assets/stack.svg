@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300"
+ viewBox="0 0 1000 300" role="img" aria-labelledby="title">
+<title id="title">Tools and techniques used in selected projects</title>
+<style>
+text{font-family:Consolas,SFMono-Regular,monospace;fill:#ffeed2}
+.display{font-family:Georgia,"Times New Roman",serif}
+.label{fill:#ff9a55;letter-spacing:.9px}
+.moving{display:none}
+.wire{stroke:#bb976e;fill:none;stroke-width:1}
+.draft{stroke:#ffeed2;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes glow{0%,100%{opacity:.56}55%{opacity:1}}
+@media(prefers-reduced-motion:no-preference){
+ .still{display:none}.moving{display:inline}
+ .sketch{stroke-dasharray:1;animation:draw 1.3s ease-in-out both}
+ .twinkle{animation:glow 4s ease-in-out infinite}
+}
+@media(prefers-reduced-motion:reduce){
+ .moving{display:none}.still{display:inline}*{animation:none;filter:none}
+}
+</style>
+<defs></defs>
+<rect class="paper" width="1000" height="300" fill="#070b16"/>
+<path d="M500 18V282M22 150H978" class="wire" opacity=".54"/>
+<circle cx="500" cy="150" r="16" fill="#070b16" stroke="#bb976e"/><path transform="translate(500 150) scale(10)" fill="#ff8739" d="M0-1Q.06-.09 .85 0Q.06 .09 0 1Q-.06 .09-.85 0Q-.06-.09 0-1Z"/>
+<g transform="translate(32 47)">
+ <g class="wire" transform="translate(18 -11) rotate(-32)">
+  <circle r="14"/><ellipse rx="22" ry="7"/>
+  <circle cx="-19" cy="3.5" r="2.6" fill="#ffeed2" stroke="none"/>
+ </g>
+ <g class="twinkle"><path transform="translate(18 -11) scale(10)" fill="#ff8739" d="M0-1Q.06-.09 .85 0Q.06 .09 0 1Q-.06 .09-.85 0Q-.06-.09 0-1Z"/></g>
+ <text x="54" class="display" font-size="32">Backend &amp; Data<tspan fill="#ff8739">.</tspan></text>
+ <text y="39" font-size="21">Java 17 · Spring Boot · PostgreSQL</text>
+ <text y="72" font-size="21">SQL Server · T-SQL · Docker</text>
+</g>
+<g transform="translate(532 47)">
+ <g class="wire" transform="translate(18 -11) rotate(-57)">
+  <circle r="14"/><ellipse rx="22" ry="7"/>
+  <circle cx="-19" cy="3.5" r="2.6" fill="#ffeed2" stroke="none"/>
+ </g>
+ <g class="twinkle"><path transform="translate(18 -11) scale(10)" fill="#ff8739" d="M0-1Q.06-.09 .85 0Q.06 .09 0 1Q-.06 .09-.85 0Q-.06-.09 0-1Z"/></g>
+ <text x="54" class="display" font-size="32">ML &amp; Analytics<tspan fill="#ff8739">.</tspan></text>
+ <text y="39" font-size="21">Python · scikit-learn · XGBoost</text>
+ <text y="72" font-size="21">pandas · SHAP · Power BI</text>
+</g>
+<g transform="translate(32 197)">
+ <g class="wire" transform="translate(18 -11) rotate(-82)">
+  <circle r="14"/><ellipse rx="22" ry="7"/>
+  <circle cx="-19" cy="3.5" r="2.6" fill="#ffeed2" stroke="none"/>
+ </g>
+ <g class="twinkle"><path transform="translate(18 -11) scale(10)" fill="#ff8739" d="M0-1Q.06-.09 .85 0Q.06 .09 0 1Q-.06 .09-.85 0Q-.06-.09 0-1Z"/></g>
+ <text x="54" class="display" font-size="32">Web &amp; Full-Stack<tspan fill="#ff8739">.</tspan></text>
+ <text y="39" font-size="21">TypeScript · React · Next.js</text>
+ <text y="72" font-size="21">Node.js · Express · REST APIs</text>
+</g>
+<g transform="translate(532 197)">
+ <g class="wire" transform="translate(18 -11) rotate(-107)">
+  <circle r="14"/><ellipse rx="22" ry="7"/>
+  <circle cx="-19" cy="3.5" r="2.6" fill="#ffeed2" stroke="none"/>
+ </g>
+ <g class="twinkle"><path transform="translate(18 -11) scale(10)" fill="#ff8739" d="M0-1Q.06-.09 .85 0Q.06 .09 0 1Q-.06 .09-.85 0Q-.06-.09 0-1Z"/></g>
+ <text x="54" class="display" font-size="32">AI Workflow<tspan fill="#ff8739">.</tspan></text>
+ <text y="39" font-size="21">Anthropic API · Local context</text>
+ <text y="72" font-size="21">Prompt design · Input validation</text>
+</g>
+</svg>

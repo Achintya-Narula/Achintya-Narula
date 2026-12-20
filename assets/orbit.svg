@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="280"
+ viewBox="0 0 280 280" role="img" aria-labelledby="title">
+<title id="title">A knight and a moon orbit Achintya’s monogram.</title>
+<style>
+text{font-family:Consolas,SFMono-Regular,monospace;fill:#ffeed2}
+.display{font-family:Georgia,"Times New Roman",serif}
+.label{fill:#ff9a55;letter-spacing:.9px}
+.moving{display:none}
+.wire{stroke:#bb976e;fill:none;stroke-width:1}
+.draft{stroke:#ffeed2;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes glow{0%,100%{opacity:.56}55%{opacity:1}}
+@media(prefers-reduced-motion:no-preference){
+ .still{display:none}.moving{display:inline}
+ .sketch{stroke-dasharray:1;animation:draw 1.3s ease-in-out both}
+ .twinkle{animation:glow 4s ease-in-out infinite}
+}
+@media(prefers-reduced-motion:reduce){
+ .moving{display:none}.still{display:inline}*{animation:none;filter:none}
+}
+@media(prefers-reduced-motion:no-preference){.ink{filter:url(#boil)}}</style>
+<defs><filter id="boil" x="-5%" y="-15%" width="110%" height="130%">
+<feTurbulence type="fractalNoise" baseFrequency=".11" numOctaves="1" seed="4" result="grain">
+<animate attributeName="seed" calcMode="discrete" values="4;2;7;5;3;8" dur="1s" repeatCount="indefinite"/>
+</feTurbulence>
+<feDisplacementMap in="SourceGraphic" in2="grain" scale="1.5" xChannelSelector="R" yChannelSelector="G"/>
+</filter>
+<clipPath id="far"><rect x="-140" y="-140" width="280" height="140"/></clipPath>
+<clipPath id="near"><rect x="-140" width="280" height="140"/></clipPath>
+<radialGradient id="corona">
+ <stop offset=".43" stop-color="#ff8739" stop-opacity=".7"/>
+ <stop offset=".53" stop-color="#ff8739" stop-opacity=".23"/>
+ <stop offset="1" stop-color="#070b16" stop-opacity="0"/>
+</radialGradient>
+<mask id="limb" maskUnits="userSpaceOnUse" x="-130" y="-130" width="260" height="260">
+ <circle r="76" fill="white"/><circle r="51" fill="black"/>
+</mask>
+<g id="knight">
+ <circle r="15" fill="#0c1120" stroke="#ff8739" stroke-width="1.3"/>
+ <path fill="#ffeed2" d="M-7 7Q-6 3-2 0L-6 2L-9-1L-5-6L-5-11L-1-8Q8-8 7 7ZM-8 8H8V10H-8Z"/>
+ <path fill="none" stroke="#070b16" d="M0-6Q6-4 5 6M-4-4h1.8"/>
+</g>
+<g id="moon">
+ <circle r="7" fill="#ff9a55" stroke="#070b16" stroke-width="2"/>
+ <circle cx="2" cy="1" r="4.9" fill="#222938"/>
+</g></defs>
+<rect class="paper" width="280" height="280" fill="#070b16"/>
+<g transform="translate(140 140)">
+<path d="M59 34h.1M-18 -51h.1M61 9h.1M5 60h.1M-132 -9h.1M-127 88h.1M-57 -60h.1M27 -51h.1M-5 -106h.1M-75 -120h.1M85 8h.1M-26 -99h.1M48 107h.1M-72 -127h.1M-73 -86h.1M-63 -45h.1M-109 0h.1M26 -21h.1M-123 -43h.1M86 -107h.1M18 68h.1M-62 -82h.1M-89 72h.1M-125 116h.1M66 -19h.1M-125 -93h.1M-67 -97h.1M98 69h.1M81 136h.1M7 -122h.1M-129 101h.1M28 -46h.1M-65 -103h.1M-116 -81h.1M-71 75h.1M-93 134h.1M78 -86h.1M-13 -24h.1M87 49h.1M99 74h.1M94 -94h.1M5 -28h.1M-9 5h.1M57 30h.1M58 14h.1M89 -95h.1M-27 -52h.1M-27 -121h.1M-21 -44h.1M104 -13h.1M-104 -15h.1M-57 116h.1M32 -74h.1M-20 60h.1M-76 92h.1M-38 118h.1M65 46h.1M2 45h.1M-121 -45h.1M-58 -58h.1M126 129h.1M-46 74h.1M-100 -115h.1M125 44h.1M-27 68h.1M21 9h.1M-59 -4h.1M58 -18h.1M-74 7h.1M77 19h.1M70 115h.1M-14 -87h.1M120 104h.1M89 -17h.1M111 -43h.1M106 13h.1M-100 -10h.1M117 105h.1M56 -109h.1M-123 -36h.1M75 119h.1M29 51h.1M-48 82h.1M-128 -23h.1M-52 127h.1M69 -60h.1M-123 135h.1M56 -123h.1M-17 2h.1M-124 133h.1M-10 61h.1M-41 -114h.1M133 31h.1M125 -42h.1M114 -104h.1M-116 -39h.1M53 -44h.1M5 112h.1M-92 88h.1M-128 22h.1M-82 19h.1M63 -102h.1M27 88h.1M54 126h.1M-45 -93h.1M-100 53h.1M63 43h.1M-54 98h.1M-48 -1h.1M-55 -91h.1M-103 -129h.1M25 21h.1M24 29h.1M-128 -37h.1M-110 80h.1M-76 -128h.1M-60 5h.1M133 4h.1M41 -50h.1M105 135h.1M70 111h.1M-7 136h.1M3 -54h.1M-11 -123h.1M5 131h.1M-109 -38h.1M28 8h.1M9 -8h.1M13 2h.1M10 -89h.1M-102 -1h.1M20 -57h.1M71 -130h.1M55 -17h.1M55 76h.1M94 78h.1M-23 -117h.1M-33 -105h.1M15 53h.1M-126 -48h.1M117 79h.1M-91 125h.1M105 -112h.1M-75 71h.1M98 -94h.1M-90 -128h.1M-92 4h.1M95 84h.1M62 2h.1M-119 -58h.1M-92 71h.1M61 45h.1M104 -34h.1M53 -92h.1M130 125h.1M-55 12h.1M-31 -42h.1M2 2h.1M112 116h.1M-91 -11h.1M132 -22h.1M-54 -123h.1M-95 -92h.1M1 30h.1M-10 -47h.1M-71 -7h.1M-61 -49h.1M43 -133h.1M116 -95h.1M-95 -99h.1M-79 44h.1M-61 -90h.1M-34 7h.1M50 -12h.1M-98 -62h.1M17 -94h.1M-54 -102h.1M-41 98h.1M-13 -28h.1M-8 108h.1M-25 13h.1M-94 42h.1M124 76h.1M118 43h.1M92 109h.1M41 61h.1M19 -61h.1M-88 -125h.1M92 -59h.1M12 85h.1M107 98h.1M-58 111h.1M27 -18h.1M-91 41h.1M-94 -79h.1M12 11h.1M-3 -14h.1M34 -27h.1M-133 127h.1M133 100h.1M81 -101h.1M121 102h.1M-19 -86h.1M83 -57h.1M71 -70h.1M-88 -127h.1M89 -10h.1M-37 73h.1M38 68h.1M-16 76h.1M100 12h.1M5 67h.1M-119 85h.1M19 -34h.1M40 -42h.1M-49 -119h.1M31 69h.1M-107 104h.1M-111 104h.1M79 6h.1M-51 91h.1M-65 92h.1M84 -78h.1M-15 110h.1M122 -126h.1M-90 -38h.1M-61 21h.1M-110 -107h.1M46 130h.1M-120 50h.1M100 36h.1M-8 29h.1M54 -20h.1M-101 -32h.1M-124 -131h.1M85 69h.1M-129 -93h.1M98 -71h.1M-133 136h.1M125 -56h.1M115 66h.1M-111 -83h.1M-89 -69h.1M102 -39h.1M-30 -42h.1M-82 62h.1M-67 -56h.1M-112 -89h.1M-46 -120h.1M-128 -75h.1M69 34h.1M-97 -1h.1M-4 -108h.1M-41 43h.1M5 94h.1M-73 102h.1M92 41h.1M-16 14h.1M91 -136h.1M-102 -117h.1" stroke="#ffeed2" stroke-linecap="round" opacity=".7"/>
+<circle r="110" fill="url(#corona)"/>
+<g class="wire" opacity=".52">
+ <circle r="110"/><circle r="106" stroke-dasharray="2 5"/>
+ <path d="M0-130V130M-130 0H130M-87-87L87 87M-87 87L87-87" stroke-dasharray="3 6"/>
+</g>
+<path class="wire" opacity=".68" d="M0.00 113.00L0.00 120.00M4.93 112.89L5.04 115.39M9.85 112.57L10.07 115.06M14.75 112.03L15.08 114.51M19.62 111.28L20.06 113.75M24.46 110.32L25.00 112.76M29.25 109.15L29.89 111.56M33.98 107.77L34.73 110.15M38.65 106.19L39.50 108.53M43.24 104.40L44.20 106.71M47.76 102.41L48.81 104.68M52.18 100.23L53.33 102.45M56.50 97.86L60.00 103.92M60.71 95.30L62.06 97.41M64.81 92.56L66.25 94.61M68.79 89.65L70.31 91.63M72.63 86.56L74.24 88.48M76.34 83.31L78.03 85.16M79.90 79.90L81.67 81.67M83.31 76.34L85.16 78.03M86.56 72.63L88.48 74.24M89.65 68.79L91.63 70.31M92.56 64.81L94.61 66.25M95.30 60.71L97.41 62.06M97.86 56.50L103.92 60.00M100.23 52.18L102.45 53.33M102.41 47.76L104.68 48.81M104.40 43.24L106.71 44.20M106.19 38.65L108.53 39.50M107.77 33.98L110.15 34.73M109.15 29.25L111.56 29.89M110.32 24.46L112.76 25.00M111.28 19.62L113.75 20.06M112.03 14.75L114.51 15.08M112.57 9.85L115.06 10.07M112.89 4.93L115.39 5.04M113.00 0.00L120.00 0.00M112.89 -4.93L115.39 -5.04M112.57 -9.85L115.06 -10.07M112.03 -14.75L114.51 -15.08M111.28 -19.62L113.75 -20.06M110.32 -24.46L112.76 -25.00M109.15 -29.25L111.56 -29.89M107.77 -33.98L110.15 -34.73M106.19 -38.65L108.53 -39.50M104.40 -43.24L106.71 -44.20M102.41 -47.76L104.68 -48.81M100.23 -52.18L102.45 -53.33M97.86 -56.50L103.92 -60.00M95.30 -60.71L97.41 -62.06M92.56 -64.81L94.61 -66.25M89.65 -68.79L91.63 -70.31M86.56 -72.63L88.48 -74.24M83.31 -76.34L85.16 -78.03M79.90 -79.90L81.67 -81.67M76.34 -83.31L78.03 -85.16M72.63 -86.56L74.24 -88.48M68.79 -89.65L70.31 -91.63M64.81 -92.56L66.25 -94.61M60.71 -95.30L62.06 -97.41M56.50 -97.86L60.00 -103.92M52.18 -100.23L53.33 -102.45M47.76 -102.41L48.81 -104.68M43.24 -104.40L44.20 -106.71M38.65 -106.19L39.50 -108.53M33.98 -107.77L34.73 -110.15M29.25 -109.15L29.89 -111.56M24.46 -110.32L25.00 -112.76M19.62 -111.28L20.06 -113.75M14.75 -112.03L15.08 -114.51M9.85 -112.57L10.07 -115.06M4.93 -112.89L5.04 -115.39M0.00 -113.00L0.00 -120.00M-4.93 -112.89L-5.04 -115.39M-9.85 -112.57L-10.07 -115.06M-14.75 -112.03L-15.08 -114.51M-19.62 -111.28L-20.06 -113.75M-24.46 -110.32L-25.00 -112.76M-29.25 -109.15L-29.89 -111.56M-33.98 -107.77L-34.73 -110.15M-38.65 -106.19L-39.50 -108.53M-43.24 -104.40L-44.20 -106.71M-47.76 -102.41L-48.81 -104.68M-52.18 -100.23L-53.33 -102.45M-56.50 -97.86L-60.00 -103.92M-60.71 -95.30L-62.06 -97.41M-64.81 -92.56L-66.25 -94.61M-68.79 -89.65L-70.31 -91.63M-72.63 -86.56L-74.24 -88.48M-76.34 -83.31L-78.03 -85.16M-79.90 -79.90L-81.67 -81.67M-83.31 -76.34L-85.16 -78.03M-86.56 -72.63L-88.48 -74.24M-89.65 -68.79L-91.63 -70.31M-92.56 -64.81L-94.61 -66.25M-95.30 -60.71L-97.41 -62.06M-97.86 -56.50L-103.92 -60.00M-100.23 -52.18L-102.45 -53.33M-102.41 -47.76L-104.68 -48.81M-104.40 -43.24L-106.71 -44.20M-106.19 -38.65L-108.53 -39.50M-107.77 -33.98L-110.15 -34.73M-109.15 -29.25L-111.56 -29.89M-110.32 -24.46L-112.76 -25.00M-111.28 -19.62L-113.75 -20.06M-112.03 -14.75L-114.51 -15.08M-112.57 -9.85L-115.06 -10.07M-112.89 -4.93L-115.39 -5.04M-113.00 -0.00L-120.00 -0.00M-112.89 4.93L-115.39 5.04M-112.57 9.85L-115.06 10.07M-112.03 14.75L-114.51 15.08M-111.28 19.62L-113.75 20.06M-110.32 24.46L-112.76 25.00M-109.15 29.25L-111.56 29.89M-107.77 33.98L-110.15 34.73M-106.19 38.65L-108.53 39.50M-104.40 43.24L-106.71 44.20M-102.41 47.76L-104.68 48.81M-100.23 52.18L-102.45 53.33M-97.86 56.50L-103.92 60.00M-95.30 60.71L-97.41 62.06M-92.56 64.81L-94.61 66.25M-89.65 68.79L-91.63 70.31M-86.56 72.63L-88.48 74.24M-83.31 76.34L-85.16 78.03M-79.90 79.90L-81.67 81.67M-76.34 83.31L-78.03 85.16M-72.63 86.56L-74.24 88.48M-68.79 89.65L-70.31 91.63M-64.81 92.56L-66.25 94.61M-60.71 95.30L-62.06 97.41M-56.50 97.86L-60.00 103.92M-52.18 100.23L-53.33 102.45M-47.76 102.41L-48.81 104.68M-43.24 104.40L-44.20 106.71M-38.65 106.19L-39.50 108.53M-33.98 107.77L-34.73 110.15M-29.25 109.15L-29.89 111.56M-24.46 110.32L-25.00 112.76M-19.62 111.28L-20.06 113.75M-14.75 112.03L-15.08 114.51M-9.85 112.57L-10.07 115.06M-4.93 112.89L-5.04 115.39"/>
+<g class="moving">
+ <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="80s" repeatCount="indefinite"/>
+ <path d="M-3-126H3L0-119Z M-3 126H3L0 119Z" fill="#ff8739"/>
+</g>
+<g class="twinkle"><path transform="translate(-99 -84) scale(10)" fill="#ff8739" d="M0-1Q.06-.09 .85 0Q.06 .09 0 1Q-.06 .09-.85 0Q-.06-.09 0-1Z"/><path transform="translate(99 84) scale(8)" fill="#ffeed2" d="M0-1Q.06-.09 .85 0Q.06 .09 0 1Q-.06 .09-.85 0Q-.06-.09 0-1Z"/><path transform="translate(56 -87) scale(6)" fill="#ffeed2" d="M0-1Q.06-.09 .85 0Q.06 .09 0 1Q-.06 .09-.85 0Q-.06-.09 0-1Z"/></g><g mask="url(#limb)" fill="none"><circle r="51.0" stroke="#ffeed2" stroke-dasharray="59 34" stroke-dashoffset="0" opacity="0.96"/><circle r="51.93" stroke="#ff8739" stroke-dasharray="87 30" stroke-dashoffset="7" opacity="0.93"/><circle r="52.86" stroke="#ff8739" stroke-dasharray="47 16" stroke-dashoffset="14" opacity="0.90"/><circle r="53.79" stroke="#ff8739" stroke-dasharray="37 5" stroke-dashoffset="21" opacity="0.86"/><circle r="54.72" stroke="#ffeed2" stroke-dasharray="85 20" stroke-dashoffset="28" opacity="0.83"/><circle r="55.65" stroke="#ff8739" stroke-dasharray="5 32" stroke-dashoffset="35" opacity="0.80"/><circle r="56.58" stroke="#ff8739" stroke-dasharray="83 13" stroke-dashoffset="42" opacity="0.77"/><circle r="57.51" stroke="#ff8739" stroke-dasharray="37 15" stroke-dashoffset="49" opacity="0.74"/><circle r="58.44" stroke="#ffeed2" stroke-dasharray="32 32" stroke-dashoffset="56" opacity="0.70"/><circle r="59.37" stroke="#ff8739" stroke-dasharray="87 14" stroke-dashoffset="63" opacity="0.67"/><circle r="60.3" stroke="#ff8739" stroke-dasharray="68 14" stroke-dashoffset="70" opacity="0.64"/><circle r="61.23" stroke="#ff8739" stroke-dasharray="65 16" stroke-dashoffset="77" opacity="0.61"/><circle r="62.16" stroke="#ffeed2" stroke-dasharray="12 8" stroke-dashoffset="84" opacity="0.58"/><circle r="63.09" stroke="#ff8739" stroke-dasharray="23 21" stroke-dashoffset="91" opacity="0.54"/><circle r="64.02" stroke="#ff8739" stroke-dasharray="23 17" stroke-dashoffset="98" opacity="0.51"/><circle r="64.95" stroke="#ff8739" stroke-dasharray="61 10" stroke-dashoffset="105" opacity="0.48"/><circle r="65.88" stroke="#ffeed2" stroke-dasharray="86 20" stroke-dashoffset="112" opacity="0.45"/><circle r="66.81" stroke="#ff8739" stroke-dasharray="40 18" stroke-dashoffset="119" opacity="0.42"/><circle r="67.74" stroke="#ff8739" stroke-dasharray="8 33" stroke-dashoffset="126" opacity="0.38"/><circle r="68.67" stroke="#ff8739" stroke-dasharray="84 15" stroke-dashoffset="133" opacity="0.35"/><circle r="69.6" stroke="#ffeed2" stroke-dasharray="86 25" stroke-dashoffset="140" opacity="0.32"/><circle r="70.53" stroke="#ff8739" stroke-dasharray="81 32" stroke-dashoffset="147" opacity="0.29"/><circle r="71.46" stroke="#ff8739" stroke-dasharray="42 30" stroke-dashoffset="154" opacity="0.26"/><circle r="72.39" stroke="#ff8739" stroke-dasharray="10 10" stroke-dashoffset="161" opacity="0.22"/><circle r="73.32" stroke="#ffeed2" stroke-dasharray="58 18" stroke-dashoffset="168" opacity="0.19"/><circle r="74.25" stroke="#ff8739" stroke-dasharray="90 21" stroke-dashoffset="175" opacity="0.16"/></g><g transform="rotate(-23)" clip-path="url(#far)">
+<ellipse rx="117" ry="36" fill="none" stroke="#ff8739"/>
+<ellipse rx="124" ry="39" class="wire" stroke-dasharray="2 5" opacity=".7"/>
+<g class="moving">
+ <animateMotion path="M-117 0A117 36 0 1 1 117 0A117 36 0 1 1-117 0Z" begin="0s" dur="16s" repeatCount="indefinite"/>
+ <use href="#knight" transform="rotate(23)"/>
+</g>
+<use class="still" href="#knight" transform="translate(-117 0) rotate(23)"/>
+<g class="moving">
+ <animateMotion path="M-117 0A117 36 0 1 1 117 0A117 36 0 1 1-117 0Z" begin="-8s" dur="16s" repeatCount="indefinite"/>
+ <use href="#moon" transform="rotate(23)"/>
+</g>
+<use class="still" href="#moon" transform="translate(117 0) rotate(23)"/></g>
+<circle r="53" fill="#070b16" stroke="#ffeed2" stroke-width="1.6"/>
+<circle r="49.5" class="ink" stroke="#ff8739" fill="none" stroke-width=".8"/>
+<text x="-4" text-anchor="middle" y="19" class="display" font-size="63">A<tspan fill="#ff8739">.</tspan></text>
+<g transform="rotate(-23)" clip-path="url(#near)">
+<ellipse rx="117" ry="36" fill="none" stroke="#ff8739"/>
+<ellipse rx="124" ry="39" class="wire" stroke-dasharray="2 5" opacity=".7"/>
+<g class="moving">
+ <animateMotion path="M-117 0A117 36 0 1 1 117 0A117 36 0 1 1-117 0Z" begin="0s" dur="16s" repeatCount="indefinite"/>
+ <use href="#knight" transform="rotate(23)"/>
+</g>
+<use class="still" href="#knight" transform="translate(-117 0) rotate(23)"/>
+<g class="moving">
+ <animateMotion path="M-117 0A117 36 0 1 1 117 0A117 36 0 1 1-117 0Z" begin="-8s" dur="16s" repeatCount="indefinite"/>
+ <use href="#moon" transform="rotate(23)"/>
+</g>
+<use class="still" href="#moon" transform="translate(117 0) rotate(23)"/></g></g>
+</svg>

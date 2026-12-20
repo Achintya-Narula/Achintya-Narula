@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="78"
+ viewBox="0 0 1000 78" role="img" aria-labelledby="title">
+<title id="title">06 // Experience &amp; Recognition</title>
+<style>
+text{font-family:Consolas,SFMono-Regular,monospace;fill:#ffeed2}
+.display{font-family:Georgia,"Times New Roman",serif}
+.label{fill:#ff9a55;letter-spacing:.9px}
+.moving{display:none}
+.wire{stroke:#bb976e;fill:none;stroke-width:1}
+.draft{stroke:#ffeed2;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes glow{0%,100%{opacity:.56}55%{opacity:1}}
+@media(prefers-reduced-motion:no-preference){
+ .still{display:none}.moving{display:inline}
+ .sketch{stroke-dasharray:1;animation:draw 1.3s ease-in-out both}
+ .twinkle{animation:glow 4s ease-in-out infinite}
+}
+@media(prefers-reduced-motion:reduce){
+ .moving{display:none}.still{display:inline}*{animation:none;filter:none}
+}
+@media(prefers-color-scheme:light){
+    .paper{fill:#f6efe2}.display{fill:#1a1612}.label{fill:#77452a}.rule{stroke:#a87956}
+    }@media(prefers-reduced-motion:no-preference){.ink{filter:url(#boil)}}</style>
+<defs><filter id="boil" x="-5%" y="-15%" width="110%" height="130%">
+<feTurbulence type="fractalNoise" baseFrequency=".11" numOctaves="1" seed="4" result="grain">
+<animate attributeName="seed" calcMode="discrete" values="4;2;7;5;3;8" dur="1s" repeatCount="indefinite"/>
+</feTurbulence>
+<feDisplacementMap in="SourceGraphic" in2="grain" scale="1.5" xChannelSelector="R" yChannelSelector="G"/>
+</filter></defs>
+<rect class="paper" width="1000" height="78" fill="#070b16"/>
+
+<text class="label" x="22" y="49" font-size="24">06 //</text>
+<text class="display" x="118" y="51" font-size="41">Experience &amp; Recognition<tspan fill="#ff8739">.</tspan></text>
+<g stroke="#bb976e" class="rule ink" fill="none">
+ <path d="M627 39H924m-30 4h30M965 39h16m-16 4h9"/>
+ <path d="M627 35l4 4-4 4-4-4Z"/>
+</g>
+<g class="twinkle"><path transform="translate(945 39) scale(17)" fill="#ff8739" d="M0-1Q.06-.09 .85 0Q.06 .09 0 1Q-.06 .09-.85 0Q-.06-.09 0-1Z"/></g>
+</svg>

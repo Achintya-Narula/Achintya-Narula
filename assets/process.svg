@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="224"
+ viewBox="0 0 1000 224" role="img" aria-labelledby="title">
+<title id="title">Question, architect, stress-test and verify.</title>
+<style>
+text{font-family:Consolas,SFMono-Regular,monospace;fill:#ffeed2}
+.display{font-family:Georgia,"Times New Roman",serif}
+.label{fill:#ff9a55;letter-spacing:.9px}
+.moving{display:none}
+.wire{stroke:#bb976e;fill:none;stroke-width:1}
+.draft{stroke:#ffeed2;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes glow{0%,100%{opacity:.56}55%{opacity:1}}
+@media(prefers-reduced-motion:no-preference){
+ .still{display:none}.moving{display:inline}
+ .sketch{stroke-dasharray:1;animation:draw 1.3s ease-in-out both}
+ .twinkle{animation:glow 4s ease-in-out infinite}
+}
+@media(prefers-reduced-motion:reduce){
+ .moving{display:none}.still{display:inline}*{animation:none;filter:none}
+}
+</style>
+<defs></defs>
+<rect class="paper" width="1000" height="224" fill="#070b16"/>
+<path class="wire" opacity=".4" d="M25 69H975M25 73H975" stroke-dasharray="1 6"/>
+<g transform="translate(125 71)" text-anchor="middle">
+ <path class="wire" opacity=".68" d="M0.00 49.00L0.00 56.00M6.40 48.58L6.72 51.06M12.68 47.33L13.33 49.75M18.75 45.27L19.71 47.58M24.50 42.44L25.75 44.60M29.83 38.87L31.35 40.86M34.65 34.65L39.60 39.60M38.87 29.83L40.86 31.35M42.44 24.50L44.60 25.75M45.27 18.75L47.58 19.71M47.33 12.68L49.75 13.33M48.58 6.40L51.06 6.72M49.00 0.00L56.00 0.00M48.58 -6.40L51.06 -6.72M47.33 -12.68L49.75 -13.33M45.27 -18.75L47.58 -19.71M42.44 -24.50L44.60 -25.75M38.87 -29.83L40.86 -31.35M34.65 -34.65L39.60 -39.60M29.83 -38.87L31.35 -40.86M24.50 -42.44L25.75 -44.60M18.75 -45.27L19.71 -47.58M12.68 -47.33L13.33 -49.75M6.40 -48.58L6.72 -51.06M0.00 -49.00L0.00 -56.00M-6.40 -48.58L-6.72 -51.06M-12.68 -47.33L-13.33 -49.75M-18.75 -45.27L-19.71 -47.58M-24.50 -42.44L-25.75 -44.60M-29.83 -38.87L-31.35 -40.86M-34.65 -34.65L-39.60 -39.60M-38.87 -29.83L-40.86 -31.35M-42.44 -24.50L-44.60 -25.75M-45.27 -18.75L-47.58 -19.71M-47.33 -12.68L-49.75 -13.33M-48.58 -6.40L-51.06 -6.72M-49.00 -0.00L-56.00 -0.00M-48.58 6.40L-51.06 6.72M-47.33 12.68L-49.75 13.33M-45.27 18.75L-47.58 19.71M-42.44 24.50L-44.60 25.75M-38.87 29.83L-40.86 31.35M-34.65 34.65L-39.60 39.60M-29.83 38.87L-31.35 40.86M-24.50 42.44L-25.75 44.60M-18.75 45.27L-19.71 47.58M-12.68 47.33L-13.33 49.75M-6.40 48.58L-6.72 51.06"/>
+ <circle r="44" class="wire"/><circle r="40" fill="#070b16" stroke="#222938"/>
+ <path d="M-2-5a22 22 0 1 1-44 0a22 22 0 1 1 44 0M-8 11L11 30M-34-5h20m-10-10v20" transform="translate(16 0)" class="draft" opacity=".47"/>
+ <path d="M-2-5a22 22 0 1 1-44 0a22 22 0 1 1 44 0M-8 11L11 30M-34-5h20m-10-10v20" transform="translate(16 0)" class="draft sketch" pathLength="1"
+ style="animation-delay:0.00s"/>
+ <text y="89" class="label" font-size="21">01 QUESTION</text>
+ <text y="126" class="display" font-size="29">Find the limit</text>
+</g>
+<path d="M187 71h38q16 0 16-17V36q0-17 16-17h56" class="wire" stroke-dasharray="5 4"/>
+<path d="M307 14l7 5-7 5" stroke="#ff8739" fill="none"/>
+<g class="moving"><path transform="translate(0 0) scale(8)" fill="#ff8739" d="M0-1Q.06-.09 .85 0Q.06 .09 0 1Q-.06 .09-.85 0Q-.06-.09 0-1Z"/>
+ <animateMotion path="M187 71h38q16 0 16-17V36q0-17 16-17h56" dur="5.4s" begin="-5.4s" repeatCount="indefinite"
+ calcMode="linear" keyPoints="0;1;1" keyTimes="0;.333;1"/>
+ <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.05;.27;.333;1" dur="5.4s"
+ begin="-5.4s" repeatCount="indefinite"/>
+</g>
+<g transform="translate(375 71)" text-anchor="middle">
+ <path class="wire" opacity=".68" d="M0.00 49.00L0.00 56.00M6.40 48.58L6.72 51.06M12.68 47.33L13.33 49.75M18.75 45.27L19.71 47.58M24.50 42.44L25.75 44.60M29.83 38.87L31.35 40.86M34.65 34.65L39.60 39.60M38.87 29.83L40.86 31.35M42.44 24.50L44.60 25.75M45.27 18.75L47.58 19.71M47.33 12.68L49.75 13.33M48.58 6.40L51.06 6.72M49.00 0.00L56.00 0.00M48.58 -6.40L51.06 -6.72M47.33 -12.68L49.75 -13.33M45.27 -18.75L47.58 -19.71M42.44 -24.50L44.60 -25.75M38.87 -29.83L40.86 -31.35M34.65 -34.65L39.60 -39.60M29.83 -38.87L31.35 -40.86M24.50 -42.44L25.75 -44.60M18.75 -45.27L19.71 -47.58M12.68 -47.33L13.33 -49.75M6.40 -48.58L6.72 -51.06M0.00 -49.00L0.00 -56.00M-6.40 -48.58L-6.72 -51.06M-12.68 -47.33L-13.33 -49.75M-18.75 -45.27L-19.71 -47.58M-24.50 -42.44L-25.75 -44.60M-29.83 -38.87L-31.35 -40.86M-34.65 -34.65L-39.60 -39.60M-38.87 -29.83L-40.86 -31.35M-42.44 -24.50L-44.60 -25.75M-45.27 -18.75L-47.58 -19.71M-47.33 -12.68L-49.75 -13.33M-48.58 -6.40L-51.06 -6.72M-49.00 -0.00L-56.00 -0.00M-48.58 6.40L-51.06 6.72M-47.33 12.68L-49.75 13.33M-45.27 18.75L-47.58 19.71M-42.44 24.50L-44.60 25.75M-38.87 29.83L-40.86 31.35M-34.65 34.65L-39.60 39.60M-29.83 38.87L-31.35 40.86M-24.50 42.44L-25.75 44.60M-18.75 45.27L-19.71 47.58M-12.68 47.33L-13.33 49.75M-6.40 48.58L-6.72 51.06"/>
+ <circle r="44" class="wire"/><circle r="40" fill="#070b16" stroke="#222938"/>
+ <path d="M-35-13L0-30L35-13L0 4ZM-35 0L0 17L35 0M-35 13L0 30L35 13M0 4V30" transform="translate(0 0)" class="draft" opacity=".47"/>
+ <path d="M-35-13L0-30L35-13L0 4ZM-35 0L0 17L35 0M-35 13L0 30L35 13M0 4V30" transform="translate(0 0)" class="draft sketch" pathLength="1"
+ style="animation-delay:0.88s"/>
+ <text y="89" class="label" font-size="21">02 ARCHITECT</text>
+ <text y="126" class="display" font-size="29">Set the rules</text>
+</g>
+<path d="M437 71h38q16 0 16-17V36q0-17 16-17h56" class="wire" stroke-dasharray="5 4"/>
+<path d="M557 14l7 5-7 5" stroke="#ff8739" fill="none"/>
+<g class="moving"><path transform="translate(0 0) scale(8)" fill="#ff8739" d="M0-1Q.06-.09 .85 0Q.06 .09 0 1Q-.06 .09-.85 0Q-.06-.09 0-1Z"/>
+ <animateMotion path="M437 71h38q16 0 16-17V36q0-17 16-17h56" dur="5.4s" begin="-3.6s" repeatCount="indefinite"
+ calcMode="linear" keyPoints="0;1;1" keyTimes="0;.333;1"/>
+ <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.05;.27;.333;1" dur="5.4s"
+ begin="-3.6s" repeatCount="indefinite"/>
+</g>
+<g transform="translate(625 71)" text-anchor="middle">
+ <path class="wire" opacity=".68" d="M0.00 49.00L0.00 56.00M6.40 48.58L6.72 51.06M12.68 47.33L13.33 49.75M18.75 45.27L19.71 47.58M24.50 42.44L25.75 44.60M29.83 38.87L31.35 40.86M34.65 34.65L39.60 39.60M38.87 29.83L40.86 31.35M42.44 24.50L44.60 25.75M45.27 18.75L47.58 19.71M47.33 12.68L49.75 13.33M48.58 6.40L51.06 6.72M49.00 0.00L56.00 0.00M48.58 -6.40L51.06 -6.72M47.33 -12.68L49.75 -13.33M45.27 -18.75L47.58 -19.71M42.44 -24.50L44.60 -25.75M38.87 -29.83L40.86 -31.35M34.65 -34.65L39.60 -39.60M29.83 -38.87L31.35 -40.86M24.50 -42.44L25.75 -44.60M18.75 -45.27L19.71 -47.58M12.68 -47.33L13.33 -49.75M6.40 -48.58L6.72 -51.06M0.00 -49.00L0.00 -56.00M-6.40 -48.58L-6.72 -51.06M-12.68 -47.33L-13.33 -49.75M-18.75 -45.27L-19.71 -47.58M-24.50 -42.44L-25.75 -44.60M-29.83 -38.87L-31.35 -40.86M-34.65 -34.65L-39.60 -39.60M-38.87 -29.83L-40.86 -31.35M-42.44 -24.50L-44.60 -25.75M-45.27 -18.75L-47.58 -19.71M-47.33 -12.68L-49.75 -13.33M-48.58 -6.40L-51.06 -6.72M-49.00 -0.00L-56.00 -0.00M-48.58 6.40L-51.06 6.72M-47.33 12.68L-49.75 13.33M-45.27 18.75L-47.58 19.71M-42.44 24.50L-44.60 25.75M-38.87 29.83L-40.86 31.35M-34.65 34.65L-39.60 39.60M-29.83 38.87L-31.35 40.86M-24.50 42.44L-25.75 44.60M-18.75 45.27L-19.71 47.58M-12.68 47.33L-13.33 49.75M-6.40 48.58L-6.72 51.06"/>
+ <circle r="44" class="wire"/><circle r="40" fill="#070b16" stroke="#222938"/>
+ <path d="M-36 4H-23L-16-13L-6 25L5-30L16 13L23 4H36" transform="translate(0 0)" class="draft" opacity=".47"/>
+ <path d="M-36 4H-23L-16-13L-6 25L5-30L16 13L23 4H36" transform="translate(0 0)" class="draft sketch" pathLength="1"
+ style="animation-delay:1.76s"/>
+ <text y="89" class="label" font-size="21">03 STRESS-TEST</text>
+ <text y="126" class="display" font-size="29">Race or replay</text>
+</g>
+<path d="M687 71h38q16 0 16-17V36q0-17 16-17h56" class="wire" stroke-dasharray="5 4"/>
+<path d="M807 14l7 5-7 5" stroke="#ff8739" fill="none"/>
+<g class="moving"><path transform="translate(0 0) scale(8)" fill="#ff8739" d="M0-1Q.06-.09 .85 0Q.06 .09 0 1Q-.06 .09-.85 0Q-.06-.09 0-1Z"/>
+ <animateMotion path="M687 71h38q16 0 16-17V36q0-17 16-17h56" dur="5.4s" begin="-1.8s" repeatCount="indefinite"
+ calcMode="linear" keyPoints="0;1;1" keyTimes="0;.333;1"/>
+ <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.05;.27;.333;1" dur="5.4s"
+ begin="-1.8s" repeatCount="indefinite"/>
+</g>
+<g transform="translate(875 71)" text-anchor="middle">
+ <path class="wire" opacity=".68" d="M0.00 49.00L0.00 56.00M6.40 48.58L6.72 51.06M12.68 47.33L13.33 49.75M18.75 45.27L19.71 47.58M24.50 42.44L25.75 44.60M29.83 38.87L31.35 40.86M34.65 34.65L39.60 39.60M38.87 29.83L40.86 31.35M42.44 24.50L44.60 25.75M45.27 18.75L47.58 19.71M47.33 12.68L49.75 13.33M48.58 6.40L51.06 6.72M49.00 0.00L56.00 0.00M48.58 -6.40L51.06 -6.72M47.33 -12.68L49.75 -13.33M45.27 -18.75L47.58 -19.71M42.44 -24.50L44.60 -25.75M38.87 -29.83L40.86 -31.35M34.65 -34.65L39.60 -39.60M29.83 -38.87L31.35 -40.86M24.50 -42.44L25.75 -44.60M18.75 -45.27L19.71 -47.58M12.68 -47.33L13.33 -49.75M6.40 -48.58L6.72 -51.06M0.00 -49.00L0.00 -56.00M-6.40 -48.58L-6.72 -51.06M-12.68 -47.33L-13.33 -49.75M-18.75 -45.27L-19.71 -47.58M-24.50 -42.44L-25.75 -44.60M-29.83 -38.87L-31.35 -40.86M-34.65 -34.65L-39.60 -39.60M-38.87 -29.83L-40.86 -31.35M-42.44 -24.50L-44.60 -25.75M-45.27 -18.75L-47.58 -19.71M-47.33 -12.68L-49.75 -13.33M-48.58 -6.40L-51.06 -6.72M-49.00 -0.00L-56.00 -0.00M-48.58 6.40L-51.06 6.72M-47.33 12.68L-49.75 13.33M-45.27 18.75L-47.58 19.71M-42.44 24.50L-44.60 25.75M-38.87 29.83L-40.86 31.35M-34.65 34.65L-39.60 39.60M-29.83 38.87L-31.35 40.86M-24.50 42.44L-25.75 44.60M-18.75 45.27L-19.71 47.58M-12.68 47.33L-13.33 49.75M-6.40 48.58L-6.72 51.06"/>
+ <circle r="44" class="wire"/><circle r="40" fill="#070b16" stroke="#222938"/>
+ <path d="M0-29L26-18V1Q25 18 0 31Q-25 18-26 1V-18ZM-13 0L-3 10L14-9" transform="translate(0 0)" class="draft" opacity=".47"/>
+ <path d="M0-29L26-18V1Q25 18 0 31Q-25 18-26 1V-18ZM-13 0L-3 10L14-9" transform="translate(0 0)" class="draft sketch" pathLength="1"
+ style="animation-delay:2.64s"/>
+ <text y="89" class="label" font-size="21">04 VERIFY</text>
+ <text y="126" class="display" font-size="29">Check the result</text>
+</g>
+</svg>
