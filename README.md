@@ -1,5 +1,8 @@
 <a href="https://achintya-portfolio-roan.vercel.app/">
-  <img src="./assets/portfolio-horizon.webp" width="100%" alt="Achintya Narula · Software Engineering and Applied ML. I build backend systems and train machine learning models. My favorite part is finding out where they break.">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/portfolio-horizon.webp">
+    <img src="./assets/orbiting-horizon.svg" width="100%" alt="Achintya Narula · Software Engineering and Applied ML. I build backend systems and train machine learning models. My favorite part is finding out where they break.">
+  </picture>
 </a>
 
 <p align="center">
@@ -13,7 +16,7 @@ I study computer science at **Shaheed Bhagat Singh State University** and serve 
 
 **Open to internships from January 2027** in software engineering and applied ML across India.
 
-## Projects
+## <img src="./assets/project-orbit.svg" width="25" alt=""> Projects
 
 <table>
 <tr>
@@ -62,7 +65,7 @@ I study computer science at **Shaheed Bhagat Singh State University** and serve 
 
 [Explore the projects in my portfolio →](https://achintya-portfolio-roan.vercel.app/#projects) &nbsp;·&nbsp; [See my toolkit →](https://achintya-portfolio-roan.vercel.app/#skills)
 
-## Sketchbook
+## <img src="./assets/sketch-stars.svg" width="25" alt=""> Sketchbook
 
 I like chess, black holes and pen-and-ink sketches. Can a knight visit every square exactly once, then jump back to where it started?
 

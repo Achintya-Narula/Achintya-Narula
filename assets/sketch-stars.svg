@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="32" height="32" viewBox="0 0 32 32">
+<style>@media (prefers-reduced-motion: reduce) { .motion { display: none } }</style>
+<path d="M5 6 L24 12 L14 26 L5 6" fill="none" stroke="#9197a1" stroke-width="1.2"/>
+<g fill="#d5a36f"><circle cx="5" cy="6" r="2.4"/><circle cx="24" cy="12" r="2.4"/><circle cx="14" cy="26" r="2.4"/></g>
+<circle class="motion" r="2.6" fill="#ffdea6">
+  <animateMotion path="M5 6 L24 12 L14 26 L5 6" dur="9s" repeatCount="indefinite"/>
+</circle>
+</svg>
