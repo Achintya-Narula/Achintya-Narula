@@ -1,48 +1,70 @@
-<p align="center">
-  <img src="./assets/event-horizon.webp" width="100%" alt="Achintya Narula. An ivory chess knight on a board curving toward a black hole." />
-</p>
+<a href="https://achintya-portfolio-roan.vercel.app/">
+  <img src="./assets/portfolio-horizon.webp" width="100%" alt="Achintya Narula · Software Engineering and Applied ML. I build backend systems and train machine learning models. My favorite part is finding out where they break.">
+</a>
 
 <p align="center">
-  <a href="https://achintya-portfolio-roan.vercel.app"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/achintyanarula"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
-  <a href="https://achintya-portfolio-roan.vercel.app/#contact"><strong>Contact</strong></a> &nbsp;·&nbsp;
-  <a href="https://achintya-portfolio-roan.vercel.app/#tracks"><strong>Résumés</strong></a>
+  <a href="https://achintya-portfolio-roan.vercel.app/"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
+  <a href="https://achintya-portfolio-roan.vercel.app/#tracks">Résumés</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/achintyanarula">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://achintya-portfolio-roan.vercel.app/#contact">Contact</a>
 </p>
 
-I'm **Achintya**. I build backend systems and machine learning tools. I like starting with a question I can test. What happens when 20 students try to book the last three seats at once?
-
-I study computer science at Shaheed Bhagat Singh State University, where I'm **Technical Head at GDG on Campus**. I graduate in May 2027.
+I study computer science at **Shaheed Bhagat Singh State University** and serve as **Technical Head at GDG on Campus**. I expect to graduate in May 2027.
 
 **Open to internships from January 2027** in software engineering and applied ML across India.
 
-## <img src="./assets/star.svg" width="23" alt="" /> Selected work
+## Projects
 
-[![CampusQueue · Backend](./assets/campus.svg)](./notes/campus-queue.md)
+<table>
+<tr>
+<td width="50%" valign="top">
+  <a href="./notes/campus-queue.md"><img src="./assets/campus.webp" width="100%" alt="Workshop API response showing three confirmed students and 17 on the waitlist"></a>
+  <br>
+  <a href="./notes/campus-queue.md"><strong>CampusQueue</strong></a>
+  <p>A PostgreSQL row lock kept workshop bookings within capacity. In five runs, 20 students competed for three seats and 17 joined the waitlist.</p>
+</td>
+<td width="50%" valign="top">
+  <a href="./notes/lab.md#placement-tracker"><img src="./assets/tracker.webp" width="100%" alt="Application pipeline with upcoming interviews and reminders"></a>
+  <br>
+  <a href="./notes/lab.md#placement-tracker"><strong>Placement Tracker</strong></a>
+  <p>Rescheduling an interview removes the old reminder. My 22 tests cover duplicate requests and account isolation in the TypeScript API.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+  <a href="./notes/customer-churn.md"><img src="./assets/churn.webp" width="100%" alt="XGBoost holdout evaluation and feature importance"></a>
+  <br>
+  <a href="./notes/customer-churn.md"><strong>Customer Churn Prediction</strong></a>
+  <p>XGBoost scored 0.8486 ROC-AUC on 1,761 held-out customers. Lowering the cutoff raised recall from 50.1% to 73.7%.</p>
+</td>
+<td width="50%" valign="top">
+  <a href="./notes/lab.md#issuesense"><img src="./assets/issues.webp" width="100%" alt="Issue classifier with a confusion matrix and per-label scores"></a>
+  <br>
+  <a href="./notes/lab.md#issuesense"><strong>IssueSense</strong></a>
+  <p>My Python classifier sends uncertain GitHub issues to a person for review. It labeled 19 of 23 held-out issues correctly.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+  <a href="./notes/sales-warehouse.md"><img src="./assets/warehouse.webp" width="100%" alt="Data quality report for 5,000 sales with all 13 checks passing"></a>
+  <br>
+  <a href="./notes/sales-warehouse.md"><strong>Sales Data Warehouse</strong></a>
+  <p>I replayed a batch of 30 customer edits in SQL Server. The second load made zero updates and preserved all 5,000 sales.</p>
+</td>
+<td width="50%" valign="top">
+  <a href="./notes/lab.md#claude-genai-lab-assistant"><img src="./assets/lab.webp" width="100%" alt="Student lab assistant with four modes and a set of reference notes"></a>
+  <br>
+  <a href="./notes/lab.md#claude-genai-lab-assistant"><strong>Claude GenAI Lab Assistant</strong></a>
+  <p>I built a Next.js assistant that uses campus lab notes to give students a hint, help them debug or explain a concept.</p>
+</td>
+</tr>
+</table>
 
-My **Java** and **Spring Boot** API locks the workshop row in **PostgreSQL** before assigning a seat. In five runs with 20 students each, the result was always **3 confirmed, 17 waitlisted**. [How the queue works →](./notes/campus-queue.md)
+[Explore the projects in my portfolio →](https://achintya-portfolio-roan.vercel.app/#projects) &nbsp;·&nbsp; [See my toolkit →](https://achintya-portfolio-roan.vercel.app/#skills)
 
-[![Customer Churn · Machine learning](./assets/churn.svg)](./notes/customer-churn.md)
+## Sketchbook
 
-I compared three models in **Python** using five-fold cross-validation. XGBoost scored **0.8486 ROC-AUC** on 1,761 customers held out from IBM’s sample. [How I tested it →](./notes/customer-churn.md)
-
-[![Sales Warehouse · Data engineering](./assets/warehouse.svg)](./notes/sales-warehouse.md)
-
-I generated 5,000 sales in Python to test a **SQL Server** warehouse. Loading a batch of customer edits updated **30 records**. Loading it again updated **zero**. [Why I run it twice →](./notes/sales-warehouse.md)
-
-<details>
-<summary><strong>Three more projects</strong></summary>
-
-- **Placement Tracker** · When an interview moves, the old reminder disappears. I wrote 22 tests for the TypeScript and Node.js app.
-- **IssueSense** · A Python classifier suggests labels for GitHub issues and asks for human review when confidence is low.
-- **Claude GenAI Lab Assistant** · A Next.js tool that uses campus lab notes to give hints, explain concepts and help students debug.
-
-[Explore all six projects on my portfolio →](https://achintya-portfolio-roan.vercel.app/#projects)
-
-</details>
-
-## <img src="./assets/star.svg" width="23" alt="" /> Sketchbook
-
-I like chess, black holes and pen-and-ink sketches. Here’s a chess problem drawn as a constellation. Can a knight visit every square exactly once, then jump back to where it started?
+I like chess, black holes and pen-and-ink sketches. Can a knight visit every square exactly once, then jump back to where it started?
 
 <a href="https://github.com/Achintya-Narula/Achintya-Narula/tree/main/sketchbook">
   <picture>
